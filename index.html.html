@@ -1,0 +1,2133 @@
+<!DOCTYPE html>
+<html lang="si" dir="ltr"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwNDUzOTk1MDEyMTE4MTc1NjE3MiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjX2E3OTRmOWY5ODMyZGNkZTNfM2Q4MWFlM2ZfZ3JhbW1hcl9jaGVja2VyX3NkaGFuYW5qYXlhLmh0bWwtdW5kZWZpbmVkIn0sImV4cCI6MTc5NjQ4MzE0NSwiaWF0IjoxNzk2NDc5NTQ1LCJhbGciOiJSUzI1NiJ9.fDcnSN38N9FiKOJuJSahr7L8doNTzjsQi4aUP6uWuDnK5se10JAh4ujlgRU8BgFHce1M4l3YRvlvk3vQBYwGC66Lx9ywmwy6qVRg_BlOZNEL_4L02WofRP76C8V_dr67jBKOM1qPGCd_30xw4npxXvSZ8amys7yk1XDCAYZTVbJu_ZIhyTGmOxkYkeFchwWS7U32DkYtRrKe2NbBGhioGqZxAAtfkXBf6Esm-gGI3YVchLgAQ7HEShiSaKsV-TiM7HXcoeDBEpJvs5TtQAjyUV2moQFRPiCVBpTj1syPd5FmBVy0MqcuafTefRRflcfdaQJWZD_Hco4275W8BgNyHw","c_a794f9f9832dcde3_3d81ae3f_grammar_checker_sdhananjaya.html-undefined")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ව්‍යාකරණ හා අක්ෂර වින්‍යාස පරීක්ෂකය | s@dhananjaya</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.0.5/dist/tesseract.min.js" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;600;700&amp;family=Gemunu+Libre:wght@400;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Merriweather:wght@400;700&amp;family=Noto+Sans+Devanagari:wght@400;600&amp;family=Noto+Sans+Sinhala:wght@400;500;600;700&amp;family=Noto+Sans+Tamil:wght@400;600&amp;family=Noto+Serif+Sinhala:wght@400;600;700&amp;family=Roboto:wght@400;500;700&amp;family=Yaldevi:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans Sinhala', system-ui, -apple-system, sans-serif;
+    }
+    .err-spelling {
+      background-color: rgba(239, 68, 68, 0.14);
+      border-bottom: 2px wavy #ef4444;
+      border-radius: 3px;
+      padding: 0 2px;
+      cursor: pointer;
+    }
+    .err-grammar {
+      background-color: rgba(245, 158, 11, 0.16);
+      border-bottom: 2px wavy #d97706;
+      border-radius: 3px;
+      padding: 0 2px;
+      cursor: pointer;
+    }
+    .err-spacing {
+      background-color: rgba(59, 130, 246, 0.14);
+      border-bottom: 2px dotted #3b82f6;
+      border-radius: 3px;
+      padding: 0 2px;
+      cursor: pointer;
+    }
+    .fixed-highlight {
+      background-color: rgba(16, 185, 129, 0.16);
+      border-bottom: 2px solid #10b981;
+      border-radius: 3px;
+      padding: 0 2px;
+    }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: white !important; }
+      #printArea { display: block !important; white-space: pre-wrap; font-size: 12pt; line-height: 1.6; }
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0px}.bottom-5{bottom:1.25rem}.right-5{right:1.25rem}.top-0{top:0px}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.ml-1{margin-left:0.25rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-2\.5{height:0.625rem}.h-3{height:0.75rem}.h-3\.5{height:0.875rem}.h-32{height:8rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-8{height:2rem}.max-h-\[460px\]{max-height:460px}.max-h-full{max-height:100%}.min-h-screen{min-height:100vh}.min-h-\[280px\]{min-height:280px}.w-10{width:2.5rem}.w-2\.5{width:0.625rem}.w-3{width:0.75rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-8{width:2rem}.w-full{width:100%}.max-w-7xl{max-width:80rem}.max-w-full{max-width:100%}.max-w-lg{max-width:32rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}@keyframes spin{to{transform:rotate(360deg)}}.animate-spin{animation:spin 1s linear infinite}.cursor-pointer{cursor:pointer}.resize-y{resize:vertical}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.whitespace-pre-wrap{white-space:pre-wrap}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-indigo-200{--tw-border-opacity:1;border-color:rgb(199 210 254 / var(--tw-border-opacity, 1))}.border-indigo-600{--tw-border-opacity:1;border-color:rgb(79 70 229 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-violet-200{--tw-border-opacity:1;border-color:rgb(221 214 254 / var(--tw-border-opacity, 1))}.border-t-transparent{border-top-color:transparent}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-blue-500{--tw-bg-opacity:1;background-color:rgb(59 130 246 / var(--tw-bg-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-red-500{--tw-bg-opacity:1;background-color:rgb(239 68 68 / var(--tw-bg-opacity, 1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.bg-slate-50\/40{background-color:rgb(248 250 252 / 0.4)}.bg-slate-50\/60{background-color:rgb(248 250 252 / 0.6)}.bg-slate-50\/70{background-color:rgb(248 250 252 / 0.7)}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/50{background-color:rgb(15 23 42 / 0.5)}.bg-transparent{background-color:transparent}.bg-violet-50{--tw-bg-opacity:1;background-color:rgb(245 243 255 / var(--tw-bg-opacity, 1))}.bg-violet-600{--tw-bg-opacity:1;background-color:rgb(124 58 237 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.from-indigo-600{--tw-gradient-from:#4f46e5 var(--tw-gradient-from-position);--tw-gradient-to:rgb(79 70 229 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-violet-600{--tw-gradient-to:#7c3aed var(--tw-gradient-to-position)}.object-contain{object-fit:contain}.p-1{padding:0.25rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.pt-1{padding-top:0.25rem}.text-center{text-align:center}.text-right{text-align:right}.text-base{font-size:1rem;line-height:1.5rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-amber-500{--tw-text-opacity:1;color:rgb(245 158 11 / var(--tw-text-opacity, 1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-blue-500{--tw-text-opacity:1;color:rgb(59 130 246 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-indigo-500{--tw-text-opacity:1;color:rgb(99 102 241 / var(--tw-text-opacity, 1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity, 1))}.text-indigo-800{--tw-text-opacity:1;color:rgb(55 48 163 / var(--tw-text-opacity, 1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-violet-500{--tw-text-opacity:1;color:rgb(139 92 246 / var(--tw-text-opacity, 1))}.text-violet-600{--tw-text-opacity:1;color:rgb(124 58 237 / var(--tw-text-opacity, 1))}.text-violet-700{--tw-text-opacity:1;color:rgb(109 40 217 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:border-indigo-400:hover{--tw-border-opacity:1;border-color:rgb(129 140 248 / var(--tw-border-opacity, 1))}.hover\:bg-emerald-100:hover{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-50\/40:hover{background-color:rgb(238 242 255 / 0.4)}.hover\:bg-indigo-700:hover{--tw-bg-opacity:1;background-color:rgb(67 56 202 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-100:hover{--tw-bg-opacity:1;background-color:rgb(255 228 230 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-violet-100:hover{--tw-bg-opacity:1;background-color:rgb(237 233 254 / var(--tw-bg-opacity, 1))}.hover\:bg-violet-700:hover{--tw-bg-opacity:1;background-color:rgb(109 40 217 / var(--tw-bg-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-indigo-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(99 102 241 / var(--tw-ring-opacity, 1))}.focus\:ring-violet-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(139 92 246 / var(--tw-ring-opacity, 1))}@media (min-width: 640px){.sm\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.sm\:p-4{padding:1rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}}@media (min-width: 768px){.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}}</style></head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+
+  <!-- Top Navigation Bar -->
+  <header class="no-print bg-white border-b border-slate-200 sticky top-0 z-30 shadow-sm">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center text-white shadow-md shrink-0">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sparkles" class="lucide lucide-sparkles w-5 h-5"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path><path d="M20 3v4"></path><path d="M22 5h-4"></path><path d="M4 17v2"></path><path d="M5 18H3"></path></svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <h1 id="appTitle" class="text-base sm:text-lg font-bold text-slate-900 leading-tight">ව්‍යාකරණ හා අක්ෂර වින්‍යාස පරීක්ෂකය</h1>
+            <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-200">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="code-2" class="lucide lucide-code-2 w-3 h-3"><path d="m18 16 4-4-4-4"></path><path d="m6 8-4 4 4 4"></path><path d="m14.5 4-5 16"></path></svg>
+              s@dhananjaya
+            </span>
+          </div>
+          <p id="appSubtitle" class="text-xs text-slate-500">
+            PDF • Word • Pictures • Text | Windows &amp; Android Ready
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 flex-wrap">
+        <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100 border border-slate-200">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="languages" class="lucide lucide-languages w-3.5 h-3.5 text-slate-600"><path d="m5 8 6 6"></path><path d="m4 14 6-6 2-3"></path><path d="M2 5h12"></path><path d="M7 2h1"></path><path d="m22 22-5-10-5 10"></path><path d="M14 18h6"></path></svg>
+          <select id="uiLangSelect" aria-label="Interface Language" class="bg-transparent text-xs font-medium text-slate-700 focus:outline-none cursor-pointer">
+            <option value="si">සිංහල (UI)</option>
+            <option value="en">English (UI)</option>
+            <option value="ta">தமிழ் (UI)</option>
+            <option value="hi">हिन्दी (UI)</option>
+            <option value="fr">Français (UI)</option>
+            <option value="es">Español (UI)</option>
+            <option value="de">Deutsch (UI)</option>
+            <option value="ar">العربية (UI)</option>
+            <option value="ja">日本語 (UI)</option>
+            <option value="zh">中文 (UI)</option>
+          </select>
+        </div>
+        <button id="btnDownloadApp" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 hover:bg-indigo-700 text-white shadow-sm transition">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="download" class="lucide lucide-download w-3.5 h-3.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+          <span data-i18n="dlAppBtn">ඇප් එක බාගන්න</span>
+        </button>
+        <button id="btnPlatformModal" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 transition">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="smartphone" class="lucide lucide-smartphone w-3.5 h-3.5"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect><path d="M12 18h.01"></path></svg>
+          <span data-i18n="platformBtn">Windows &amp; Android</span>
+        </button>
+        <button id="btnAiSettings" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-violet-50 hover:bg-violet-100 text-violet-700 border border-violet-200 transition">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="cpu" class="lucide lucide-cpu w-3.5 h-3.5"><rect width="16" height="16" x="4" y="4" rx="2"></rect><rect width="6" height="6" x="9" y="9" rx="1"></rect><path d="M15 2v2"></path><path d="M15 20v2"></path><path d="M2 15h2"></path><path d="M2 9h2"></path><path d="M20 15h2"></path><path d="M20 9h2"></path><path d="M9 2v2"></path><path d="M9 20v2"></path></svg>
+          <span data-i18n="aiBtn">AI Engine</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="no-print flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-5 space-y-5">
+
+    <!-- Source Mode Tabs -->
+    <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-3 sm:p-4">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+        <div class="flex flex-wrap gap-2" role="tablist">
+          <button type="button" data-tab="text" class="tab-btn active-tab inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-indigo-600 text-white shadow-sm transition">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="type" class="lucide lucide-type w-4 h-4"><polyline points="4 7 4 4 20 4 20 7"></polyline><line x1="9" x2="15" y1="20" y2="20"></line><line x1="12" x2="12" y1="4" y2="20"></line></svg>
+            <span data-i18n="tabText">පෙළ (Text)</span>
+          </button>
+          <button type="button" data-tab="pdf" class="tab-btn inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" class="lucide lucide-file-text w-4 h-4"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+            <span>PDF</span>
+          </button>
+          <button type="button" data-tab="word" class="tab-btn inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-spreadsheet" class="lucide lucide-file-spreadsheet w-4 h-4"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M8 13h2"></path><path d="M14 13h2"></path><path d="M8 17h2"></path><path d="M14 17h2"></path></svg>
+            <span>Word (.docx)</span>
+          </button>
+          <button type="button" data-tab="image" class="tab-btn inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="image" class="lucide lucide-image w-4 h-4"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
+            <span data-i18n="tabImage">පින්තූර (Pictures OCR)</span>
+          </button>
+        </div>
+
+        <div class="flex items-center gap-2 flex-wrap">
+          <label for="docLangSelect" class="text-xs font-medium text-slate-500" data-i18n="docLangLabel">භාෂාව:</label>
+          <select id="docLangSelect" class="text-xs sm:text-sm bg-slate-50 border border-slate-300 rounded-lg px-2.5 py-1.5 font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="auto" data-i18n="langAuto">ස්වයංක්‍රීය (Auto)</option>
+            <option value="si">සිංහල (Sinhala)</option>
+            <option value="en">English</option>
+            <option value="ta">தமிழ் (Tamil)</option>
+            <option value="hi">हिन्दी (Hindi)</option>
+            <option value="fr">Français (French)</option>
+            <option value="es">Español (Spanish)</option>
+            <option value="de">Deutsch (German)</option>
+            <option value="ar">العربية (Arabic)</option>
+            <option value="ja">日本語 (Japanese)</option>
+            <option value="zh">中文 (Chinese)</option>
+          </select>
+          <label for="fontSelect" class="text-xs font-medium text-slate-500 ml-1" data-i18n="fontLabel">ෆොන්ට් (Font):</label>
+          <select id="fontSelect" class="text-xs sm:text-sm bg-slate-50 border border-slate-300 rounded-lg px-2.5 py-1.5 font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="'Noto Sans Sinhala', 'Inter', sans-serif">Unicode (Noto Sans Sinhala)</option>
+            <option value="'Abhaya Libre', 'Noto Sans Sinhala', serif">Abhaya Libre (සිංහල)</option>
+            <option value="'Noto Serif Sinhala', serif">Noto Serif Sinhala (සිංහල)</option>
+            <option value="'Gemunu Libre', 'Noto Sans Sinhala', sans-serif">Gemunu Libre (සිංහල)</option>
+            <option value="'Yaldevi', 'Noto Sans Sinhala', sans-serif">Yaldevi (සිංහල)</option>
+            <option value="'Iskoola Pota', 'Noto Sans Sinhala', sans-serif">Iskoola Pota (Windows Sinhala)</option>
+            <option value="'Noto Sans Tamil', 'Noto Sans Sinhala', sans-serif">Noto Sans Tamil (தமிழ்)</option>
+            <option value="'Noto Sans Devanagari', sans-serif">Noto Sans Devanagari (हिन्दी)</option>
+            <option value="'Roboto', sans-serif">Roboto (English / Unicode)</option>
+            <option value="'Merriweather', serif">Merriweather (Serif)</option>
+            <option value="'JetBrains Mono', monospace">JetBrains Mono (Monospace)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Tab Panels for File Uploads -->
+      <div id="panelPdf" class="upload-panel hidden mb-4">
+        <label id="dropPdf" for="inputPdf" class="flex flex-col items-center justify-center border-2 border-dashed border-slate-300 hover:border-indigo-400 bg-slate-50 hover:bg-indigo-50/40 rounded-xl p-6 cursor-pointer transition text-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-up" class="lucide lucide-file-up w-8 h-8 text-indigo-500 mb-2"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M12 12v6"></path><path d="m15 15-3-3-3 3"></path></svg>
+          <span class="text-sm font-semibold text-slate-700" data-i18n="pdfDrop">PDF ගොනුවක් මෙතැනට දමන්න හෝ තෝරන්න</span>
+          <span class="text-xs text-slate-500 mt-1" data-i18n="pdfHint">සියලුම පිටු වලින් පෙළ ස්වයංක්‍රීයව ලබාගෙන ව්‍යාකරණ පරීක්ෂා කරයි</span>
+          <input id="inputPdf" type="file" accept=".pdf,application/pdf" class="hidden">
+        </label>
+      </div>
+
+      <div id="panelWord" class="upload-panel hidden mb-4">
+        <label id="dropWord" for="inputWord" class="flex flex-col items-center justify-center border-2 border-dashed border-slate-300 hover:border-indigo-400 bg-slate-50 hover:bg-indigo-50/40 rounded-xl p-6 cursor-pointer transition text-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-plus-2" class="lucide lucide-file-plus-2 w-8 h-8 text-blue-500 mb-2"><path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M3 15h6"></path><path d="M6 12v6"></path></svg>
+          <span class="text-sm font-semibold text-slate-700" data-i18n="wordDrop">Word (.docx) ගොනුවක් මෙතැනට දමන්න හෝ තෝරන්න</span>
+          <span class="text-xs text-slate-500 mt-1" data-i18n="wordHint">Microsoft Word ලේඛන වලින් පෙළ කියවා නිවැරදි කරයි</span>
+          <input id="inputWord" type="file" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document" class="hidden">
+        </label>
+      </div>
+
+      <div id="panelImage" class="upload-panel hidden mb-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-center">
+          <label id="dropImage" for="inputImage" class="flex flex-col items-center justify-center border-2 border-dashed border-slate-300 hover:border-indigo-400 bg-slate-50 hover:bg-indigo-50/40 rounded-xl p-6 cursor-pointer transition text-center">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="scan-text" class="lucide lucide-scan-text w-8 h-8 text-violet-500 mb-2"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><path d="M7 8h8"></path><path d="M7 12h10"></path><path d="M7 16h6"></path></svg>
+            <span class="text-sm font-semibold text-slate-700" data-i18n="imgDrop">පින්තූරයක් (JPG, PNG, WEBP) තෝරන්න</span>
+            <span class="text-xs text-slate-500 mt-1" data-i18n="imgHint">OCR තාක්ෂණයෙන් පින්තූරයේ ඇති අකුරු කියවා ගනී</span>
+            <input id="inputImage" type="file" accept="image/*" class="hidden">
+          </label>
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 flex flex-col gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-semibold text-slate-600" data-i18n="ocrLangLabel">OCR භාෂාව:</span>
+              <select id="ocrLangSelect" class="text-xs bg-white border border-slate-300 rounded-lg px-2 py-1 text-slate-700">
+                <option value="eng+sin">Sinhala + English</option>
+                <option value="sin">සිංහල (Sinhala)</option>
+                <option value="eng">English</option>
+                <option value="tam">தமிழ் (Tamil)</option>
+                <option value="hin">हिन्दी (Hindi)</option>
+                <option value="fra">Français (French)</option>
+                <option value="spa">Español (Spanish)</option>
+                <option value="deu">Deutsch (German)</option>
+                <option value="ara">العربية (Arabic)</option>
+                <option value="jpn">日本語 (Japanese)</option>
+                <option value="chi_sim">中文 (Chinese)</option>
+              </select>
+            </div>
+            <div id="imagePreviewWrap" class="h-32 bg-white border border-slate-200 rounded-lg flex items-center justify-center overflow-hidden text-xs text-slate-400">
+              <span id="imagePlaceholder" data-i18n="imgPreviewEmpty">පින්තූර පෙරදසුන</span>
+              <img id="imagePreview" src="" alt="Preview" class="hidden max-h-full max-w-full object-contain">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Progress / Status Banner -->
+      <div id="statusBanner" class="hidden mb-3 px-4 py-2.5 rounded-xl bg-indigo-50 border border-indigo-200 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5 text-xs sm:text-sm font-medium text-indigo-800">
+          <div class="w-4 h-4 border-2 border-indigo-600 border-t-transparent rounded-full animate-spin shrink-0"></div>
+          <span id="statusText">සැකසෙමින් පවතී...</span>
+        </div>
+        <span id="statusPct" class="text-xs font-bold text-indigo-700"></span>
+      </div>
+
+      <!-- Quick Sample & Action Toolbar -->
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="btnSampleSi" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sparkles" class="lucide lucide-sparkles w-3.5 h-3.5 text-amber-500"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path><path d="M20 3v4"></path><path d="M22 5h-4"></path><path d="M4 17v2"></path><path d="M5 18H3"></path></svg>
+            <span data-i18n="sampleSi">සිංහල නියැදිය</span>
+          </button>
+          <button id="btnSampleEn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sparkles" class="lucide lucide-sparkles w-3.5 h-3.5 text-indigo-500"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path><path d="M20 3v4"></path><path d="M22 5h-4"></path><path d="M4 17v2"></path><path d="M5 18H3"></path></svg>
+            <span data-i18n="sampleEn">English Sample</span>
+          </button>
+          <button id="btnClear" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-rose-50 hover:bg-rose-100 text-rose-700 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trash-2" class="lucide lucide-trash-2 w-3.5 h-3.5"><path d="M3 6h18"></path><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path><line x1="10" x2="10" y1="11" y2="17"></line><line x1="14" x2="14" y1="11" y2="17"></line></svg>
+            <span data-i18n="clearBtn">මකන්න</span>
+          </button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="btnCheck" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-indigo-600 hover:bg-indigo-700 text-white shadow-sm transition">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="search-check" class="lucide lucide-search-check w-4 h-4"><path d="m8 11 2 2 4-4"></path><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+            <span data-i18n="checkBtn">ව්‍යාකරණ පරීක්ෂා කරන්න</span>
+          </button>
+          <button id="btnAutoFixAll" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm transition">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="wand-2" class="lucide lucide-wand-2 w-4 h-4"><path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"></path><path d="m14 7 3 3"></path><path d="M5 6v4"></path><path d="M19 14v4"></path><path d="M10 2v2"></path><path d="M7 8H3"></path><path d="M21 16h-4"></path><path d="M11 3H9"></path></svg>
+            <span data-i18n="autoFixBtn">ස්වයංක්‍රීයව නිවැරදි කරන්න</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Row -->
+    <section class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+      <div class="bg-white rounded-xl border border-slate-200 p-3.5 shadow-sm">
+        <div class="text-xs text-slate-500 font-medium" data-i18n="statWords">වචන ගණන</div>
+        <div id="statWordsVal" class="text-xl font-bold text-slate-900 mt-0.5">0</div>
+      </div>
+      <div class="bg-white rounded-xl border border-slate-200 p-3.5 shadow-sm">
+        <div class="text-xs text-slate-500 font-medium" data-i18n="statChars">අකුරු ගණන</div>
+        <div id="statCharsVal" class="text-xl font-bold text-slate-900 mt-0.5">0</div>
+      </div>
+      <div class="bg-white rounded-xl border border-slate-200 p-3.5 shadow-sm">
+        <div class="text-xs text-slate-500 font-medium" data-i18n="statIssues">හඳුනාගත් දෝෂ</div>
+        <div id="statIssuesVal" class="text-xl font-bold text-amber-600 mt-0.5">0</div>
+      </div>
+      <div class="bg-white rounded-xl border border-slate-200 p-3.5 shadow-sm">
+        <div class="text-xs text-slate-500 font-medium" data-i18n="statFixed">නිවැරදි කළ ගණන</div>
+        <div id="statFixedVal" class="text-xl font-bold text-emerald-600 mt-0.5">0</div>
+      </div>
+    </section>
+
+    <!-- Main Editor + Issues Split -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+      <!-- Editor Column -->
+      <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 shadow-sm flex flex-col overflow-hidden">
+        <div class="px-4 py-3 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2 bg-slate-50/70">
+          <div class="flex items-center gap-2">
+            <button id="viewEditBtn" type="button" class="px-3 py-1 rounded-lg text-xs font-semibold bg-white border border-slate-300 text-slate-800 shadow-sm">
+              <span data-i18n="viewEdit">සංස්කරණය (Edit)</span>
+            </button>
+            <button id="viewDiffBtn" type="button" class="px-3 py-1 rounded-lg text-xs font-semibold text-slate-600 hover:bg-slate-200">
+              <span data-i18n="viewDiff">දෝෂ පෙන්වීම (Highlights)</span>
+            </button>
+          </div>
+
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <button id="btnCopy" type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 transition">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="copy" class="lucide lucide-copy w-3.5 h-3.5"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>
+              <span data-i18n="copyBtn">Copy</span>
+            </button>
+            <button id="btnDlTxt" type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 transition">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="download" class="lucide lucide-download w-3.5 h-3.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+              <span>.TXT</span>
+            </button>
+            <button id="btnDlDoc" type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 transition">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-down" class="lucide lucide-file-down w-3.5 h-3.5"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M12 18v-6"></path><path d="m9 15 3 3 3-3"></path></svg>
+              <span>Word</span>
+            </button>
+            <button id="btnPrintPdf" type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 transition">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="printer" class="lucide lucide-printer w-3.5 h-3.5"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></svg>
+              <span>PDF</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="p-4 flex-1 flex flex-col">
+          <textarea id="mainTextarea" rows="13" class="w-full flex-1 resize-y rounded-xl border border-slate-200 p-3.5 text-sm sm:text-base leading-relaxed text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder="මෙතැන ඔබේ සිංහල හෝ ඉංග්‍රීසි පෙළ ටයිප් කරන්න, නැතහොත් ඉහතින් PDF / Word / Picture ගොනුවක් තෝරන්න..."></textarea>
+          <div id="highlightView" class="hidden w-full min-h-[280px] max-h-[460px] overflow-y-auto rounded-xl border border-slate-200 p-4 text-sm sm:text-base leading-relaxed whitespace-pre-wrap bg-slate-50/40"></div>
+        </div>
+
+        <div class="px-4 py-2.5 border-t border-slate-100 bg-slate-50/60 flex flex-wrap items-center gap-4 text-xs text-slate-500">
+          <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-red-500"></span> <span data-i18n="legSpelling">අක්ෂර වින්‍යාසය (Spelling)</span></span>
+          <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span> <span data-i18n="legGrammar">ව්‍යාකරණ (Grammar)</span></span>
+          <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-blue-500"></span> <span data-i18n="legSpacing">හිස්තැන් / විරාම ලකුණු (Spacing)</span></span>
+        </div>
+      </div>
+
+      <!-- Issues List Column -->
+      <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-200 shadow-sm flex flex-col overflow-hidden">
+        <div class="px-4 py-3 border-b border-slate-200 bg-slate-50/70 flex items-center justify-between">
+          <h2 class="text-sm font-bold text-slate-800 flex items-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="list-checks" class="lucide lucide-list-checks w-4 h-4 text-indigo-600"><path d="m3 17 2 2 4-4"></path><path d="m3 7 2 2 4-4"></path><path d="M13 6h8"></path><path d="M13 12h8"></path><path d="M13 18h8"></path></svg>
+            <span data-i18n="issuesHeading">හඳුනාගත් අඩුපාඩු සහ යෝජනා</span>
+          </h2>
+          <span id="issuesBadge" class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-200 text-slate-700">0</span>
+        </div>
+
+        <div id="issuesContainer" class="p-4 space-y-3 max-h-[460px] overflow-y-auto flex-1"><div class="text-center py-10 text-slate-400 text-sm"><p>පරීක්ෂා කිරීමට පෙළක් ඇතුළත් කර "ව්‍යාකරණ පරීක්ෂා කරන්න" ඔබන්න.</p></div></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Print Area -->
+  <div id="printArea" class="hidden p-8"></div>
+
+  <!-- Footer -->
+  <footer class="no-print bg-white border-t border-slate-200 py-3 px-4 text-center text-xs text-slate-500">
+    <span>© 2026 | <strong class="text-indigo-700">නිර්මාණය: s@dhananjaya</strong> — Windows &amp; Android Grammar &amp; Spelling Suite</span>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-medium shadow-lg"></div>
+
+  <!-- Windows & Android Modal -->
+  <div id="platformModal" class="fixed inset-0 z-40 hidden bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-5 shadow-xl border border-slate-200 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-base font-bold text-slate-900 flex items-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="monitor-smartphone" class="lucide lucide-monitor-smartphone w-5 h-5 text-emerald-600"><path d="M18 8V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8"></path><path d="M10 19v-3.96 3.15"></path><path d="M7 19h5"></path><rect width="6" height="10" x="16" y="12" rx="2"></rect></svg>
+          <span data-i18n="platTitle">Windows සහ Android වල භාවිතා කරන ආකාරය</span>
+        </h3>
+        <button id="closePlatformModal" type="button" class="p-1 rounded-lg hover:bg-slate-100 text-slate-500">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
+      </div>
+      <div class="space-y-3 text-xs sm:text-sm text-slate-600 leading-relaxed">
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="font-semibold text-slate-800 mb-1">1. Windows (PC / Laptop)</div>
+          <p data-i18n="platWin">මෙම ගොනුව (.html) බාගත කර Chrome හෝ Edge මගින් විවෘත කරන්න. බ්‍රවුසරයේ "Install App / Create Shortcut" මගින් Windows Desktop ඇප් එකක් ලෙස පින් කරගත හැක.</p>
+        </div>
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="font-semibold text-slate-800 mb-1">2. Android (Phone / Tablet)</div>
+          <p data-i18n="platAnd">Android Chrome බ්‍රවුසරයෙන් මෙය විවෘත කර Menu (⋮) → "Add to Home screen" තේරීමෙන් සාමාන්‍ය Android ඇප් එකක් මෙන් භාවිතා කළ හැක.</p>
+        </div>
+      </div>
+      <div class="text-right">
+        <button id="okPlatformModal" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-700">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- AI Settings Modal -->
+  <div id="aiModal" class="fixed inset-0 z-40 hidden bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-5 shadow-xl border border-slate-200 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-base font-bold text-slate-900 flex items-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="cpu" class="lucide lucide-cpu w-5 h-5 text-violet-600"><rect width="16" height="16" x="4" y="4" rx="2"></rect><rect width="6" height="6" x="9" y="9" rx="1"></rect><path d="M15 2v2"></path><path d="M15 20v2"></path><path d="M2 15h2"></path><path d="M2 9h2"></path><path d="M20 15h2"></path><path d="M20 9h2"></path><path d="M9 2v2"></path><path d="M9 20v2"></path></svg>
+          <span data-i18n="aiTitle">AI Engine සැකසුම් (Optional Gemini API)</span>
+        </h3>
+        <button id="closeAiModal" type="button" class="p-1 rounded-lg hover:bg-slate-100 text-slate-500">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
+      </div>
+      <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="aiDesc">මෙම ඇප් එකේ සිංහල, ඉංග්‍රීසි ඇතුළු ප්‍රධාන භාෂා පරීක්ෂාව ක්ෂණිකව ක්‍රියාත්මක වේ. වඩාත් ගැඹුරු AI පරීක්ෂාවක් සඳහා ඔබගේ Gemini API Key එක ඇතුළත් කළ හැක.</p>
+      <div>
+        <label for="geminiKeyInput" class="block text-xs font-semibold text-slate-700 mb-1">Gemini API Key (Optional)</label>
+        <input id="geminiKeyInput" type="password" placeholder="AIza..." class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-violet-500">
+      </div>
+      <div class="flex items-center justify-end gap-2">
+        <button id="clearAiKey" type="button" class="px-3 py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-semibold hover:bg-slate-200">Clear Key</button>
+        <button id="saveAiKey" type="button" class="px-4 py-2 rounded-xl bg-violet-600 text-white text-xs font-semibold hover:bg-violet-700">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Configure PDF.js worker
+    if (window.pdfjsLib) {
+      pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    }
+
+    // State
+    const state = {
+      uiLang: 'si',
+      activeTab: 'text',
+      text: '',
+      issues: [],
+      fixedCount: 0,
+      viewMode: 'edit',
+      geminiKey: ''
+    };
+
+    try {
+      state.geminiKey = localStorage.getItem('sdhananjaya_gemini_key') || '';
+    } catch (e) {}
+
+    // Translations (Major Languages)
+    const i18n = {
+      si: {
+        appTitle: 'ව්‍යාකරණ හා අක්ෂර වින්‍යාස පරීක්ෂකය',
+        dlAppBtn: 'ඇප් එක බාගන්න',
+        platformBtn: 'Windows & Android',
+        aiBtn: 'AI Engine',
+        tabText: 'පෙළ (Text)',
+        tabImage: 'පින්තූර (Pictures OCR)',
+        docLangLabel: 'භාෂාව:',
+        fontLabel: 'ෆොන්ට් (Font):',
+        langAuto: 'ස්වයංක්‍රීය (Auto)',
+        pdfDrop: 'PDF ගොනුවක් මෙතැනට දමන්න හෝ තෝරන්න',
+        pdfHint: 'සියලුම පිටු වලින් පෙළ ස්වයංක්‍රීයව ලබාගෙන ව්‍යාකරණ පරීක්ෂා කරයි',
+        wordDrop: 'Word (.docx) ගොනුවක් මෙතැනට දමන්න හෝ තෝරන්න',
+        wordHint: 'Microsoft Word ලේඛන වලින් පෙළ කියවා නිවැරදි කරයි',
+        imgDrop: 'පින්තූරයක් (JPG, PNG, WEBP) තෝරන්න',
+        imgHint: 'OCR තාක්ෂණයෙන් පින්තූරයේ ඇති අකුරු කියවා ගනී',
+        ocrLangLabel: 'OCR භාෂාව:',
+        imgPreviewEmpty: 'පින්තූර පෙරදසුන',
+        sampleSi: 'සිංහල නියැදිය',
+        sampleEn: 'English Sample',
+        clearBtn: 'මකන්න',
+        checkBtn: 'ව්‍යාකරණ පරීක්ෂා කරන්න',
+        autoFixBtn: 'ස්වයංක්‍රීයව නිවැරදි කරන්න',
+        statWords: 'වචන ගණන',
+        statChars: 'අකුරු ගණන',
+        statIssues: 'හඳුනාගත් දෝෂ',
+        statFixed: 'නිවැරදි කළ ගණන',
+        viewEdit: 'සංස්කරණය (Edit)',
+        viewDiff: 'දෝෂ පෙන්වීම (Highlights)',
+        copyBtn: 'Copy',
+        legSpelling: 'අක්ෂර වින්‍යාසය (Spelling)',
+        legGrammar: 'ව්‍යාකරණ (Grammar)',
+        legSpacing: 'හිස්තැන් / විරාම ලකුණු (Spacing)',
+        issuesHeading: 'හඳුනාගත් අඩුපාඩු සහ යෝජනා',
+        issuesEmpty: 'පරීක්ෂා කිරීමට පෙළක් ඇතුළත් කර "ව්‍යාකරණ පරීක්ෂා කරන්න" ඔබන්න.',
+        noIssuesFound: 'කිසිදු ව්‍යාකරණ හෝ අක්ෂර වින්‍යාස දෝෂයක් හමු නොවීය!',
+        applyFix: 'නිවැරදි කරන්න',
+        ignoreFix: 'නොසලකන්න',
+        platTitle: 'Windows සහ Android වල භාවිතා කරන ආකාරය',
+        platWin: 'මෙම ගොනුව (.html) බාගත කර Chrome හෝ Edge මගින් විවෘත කරන්න. බ්‍රවුසරයේ "Install App / Create Shortcut" මගින් Windows Desktop ඇප් එකක් ලෙස පින් කරගත හැක.',
+        platAnd: 'Android Chrome බ්‍රවුසරයෙන් මෙය විවෘත කර Menu (⋮) → "Add to Home screen" තේරීමෙන් සාමාන්‍ය Android ඇප් එකක් මෙන් භාවිතා කළ හැක.',
+        aiTitle: 'AI Engine සැකසුම් (Optional Gemini API)',
+        aiDesc: 'මෙම ඇප් එකේ සිංහල, ඉංග්‍රීසි ඇතුළු ප්‍රධාන භාෂා පරීක්ෂාව ක්ෂණිකව ක්‍රියාත්මක වේ. වඩාත් ගැඹුරු AI පරීක්ෂාවක් සඳහා ඔබගේ Gemini API Key එක ඇතුළත් කළ හැක.'
+      },
+      en: {
+        appTitle: 'Grammar & Spelling Checker Pro',
+        dlAppBtn: 'Download App',
+        platformBtn: 'Windows & Android',
+        aiBtn: 'AI Engine',
+        tabText: 'Text',
+        tabImage: 'Pictures (OCR)',
+        docLangLabel: 'Language:',
+        fontLabel: 'Font:',
+        langAuto: 'Auto Detect',
+        pdfDrop: 'Drop a PDF file here or click to browse',
+        pdfHint: 'Extracts text from all pages and checks grammar & spelling',
+        wordDrop: 'Drop a Word (.docx) file here or click to browse',
+        wordHint: 'Reads Microsoft Word documents and fixes mistakes',
+        imgDrop: 'Select an Image (JPG, PNG, WEBP)',
+        imgHint: 'Extracts text from pictures using built-in OCR',
+        ocrLangLabel: 'OCR Language:',
+        imgPreviewEmpty: 'Image Preview',
+        sampleSi: 'Sinhala Sample',
+        sampleEn: 'English Sample',
+        clearBtn: 'Clear',
+        checkBtn: 'Check Grammar & Spelling',
+        autoFixBtn: 'Auto-Fix All',
+        statWords: 'Words',
+        statChars: 'Characters',
+        statIssues: 'Issues Found',
+        statFixed: 'Fixed',
+        viewEdit: 'Edit Mode',
+        viewDiff: 'Highlight Issues',
+        copyBtn: 'Copy',
+        legSpelling: 'Spelling',
+        legGrammar: 'Grammar',
+        legSpacing: 'Spacing & Punctuation',
+        issuesHeading: 'Detected Issues & Suggestions',
+        issuesEmpty: 'Enter text or upload a file, then click "Check Grammar & Spelling".',
+        noIssuesFound: 'No grammar or spelling issues found! Your text looks clean.',
+        applyFix: 'Fix',
+        ignoreFix: 'Ignore',
+        platTitle: 'How to Run on Windows & Android',
+        platWin: 'Download this app (.html) and open it in Chrome or Edge on Windows, then click "Install / Create Shortcut" to use it like a native Windows app.',
+        platAnd: 'Open in Chrome on Android, tap Menu (⋮) → "Add to Home screen" to install and launch it like an Android app.',
+        aiTitle: 'AI Engine Settings (Optional Gemini API)',
+        aiDesc: 'Built-in grammar checking works immediately. Optionally add a Gemini API key for deep AI-powered rewriting across all major languages.'
+      },
+      ta: {
+        appTitle: 'இலக்கண மற்றும் எழுத்துப்பிழை சரிபார்ப்பான்',
+        dlAppBtn: 'செயலியைப் பதிவிறக்கவும்',
+        tabText: 'உரை (Text)',
+        tabImage: 'படங்கள் (OCR)',
+        docLangLabel: 'மொழி:',
+        fontLabel: 'எழுத்துரு (Font):',
+        checkBtn: 'இலக்கணத்தைச் சரிபார்க்கவும்',
+        autoFixBtn: 'தானாகச் சரிசெய்',
+        clearBtn: 'அழி',
+        statWords: 'சொற்கள்',
+        statChars: 'எழுத்துக்கள்',
+        statIssues: 'பிழைகள்',
+        statFixed: 'சரிசெய்தவை',
+        issuesHeading: 'கண்டறியப்பட்ட பிழைகள்',
+        applyFix: 'சரிசெய்',
+        ignoreFix: 'தவிர்'
+      },
+      hi: {
+        appTitle: 'व्याकरण और वर्तनी जांचकर्ता',
+        dlAppBtn: 'ऐप डाउनलोड करें',
+        tabText: 'टेक्स्ट (Text)',
+        tabImage: 'चित्र (OCR)',
+        docLangLabel: 'भाषा:',
+        fontLabel: 'फ़ॉन्ट (Font):',
+        checkBtn: 'व्याकरण जांचें',
+        autoFixBtn: 'स्वतः सुधारें',
+        clearBtn: 'साफ़ करें',
+        statWords: 'शब्द',
+        statChars: 'अक्षर',
+        statIssues: 'त्रुटियाँ',
+        statFixed: 'सुधारे गए',
+        issuesHeading: 'पहचानी गई त्रुटियाँ',
+        applyFix: 'सुधारें',
+        ignoreFix: 'अनदेखा करें'
+      },
+      fr: {
+        appTitle: 'Correcteur Grammatical & Orthographique',
+        dlAppBtn: 'Télécharger',
+        tabText: 'Texte',
+        tabImage: 'Images (OCR)',
+        docLangLabel: 'Langue :',
+        fontLabel: 'Police :',
+        checkBtn: 'Vérifier le texte',
+        autoFixBtn: 'Tout corriger',
+        clearBtn: 'Effacer',
+        applyFix: 'Corriger',
+        ignoreFix: 'Ignorer'
+      },
+      es: {
+        appTitle: 'Corrector Gramatical y Ortográfico',
+        dlAppBtn: 'Descargar App',
+        tabText: 'Texto',
+        tabImage: 'Imágenes (OCR)',
+        docLangLabel: 'Idioma:',
+        fontLabel: 'Fuente:',
+        checkBtn: 'Revisar texto',
+        autoFixBtn: 'Corregir todo',
+        clearBtn: 'Limpiar',
+        applyFix: 'Corregir',
+        ignoreFix: 'Ignorar'
+      },
+      de: {
+        appTitle: 'Grammatik- & Rechtschreibprüfung',
+        dlAppBtn: 'App herunterladen',
+        tabText: 'Text',
+        tabImage: 'Bilder (OCR)',
+        docLangLabel: 'Sprache:',
+        fontLabel: 'Schriftart:',
+        checkBtn: 'Text prüfen',
+        autoFixBtn: 'Alle korrigieren',
+        clearBtn: 'Löschen',
+        applyFix: 'Korrigieren',
+        ignoreFix: 'Ignorieren'
+      },
+      ar: {
+        appTitle: 'المدقق النحوي والإملائي',
+        dlAppBtn: 'تنزيل التطبيق',
+        tabText: 'نص',
+        tabImage: 'صور (OCR)',
+        docLangLabel: 'اللغة:',
+        fontLabel: 'الخط:',
+        checkBtn: 'فحص النص',
+        autoFixBtn: 'تصحيح تلقائي',
+        clearBtn: 'مسح',
+        applyFix: 'تصحيح',
+        ignoreFix: 'تجاهل'
+      },
+      ja: {
+        appTitle: '文法・スペルチェッカー',
+        dlAppBtn: 'アプリをダウンロード',
+        tabText: 'テキスト',
+        tabImage: '画像 (OCR)',
+        docLangLabel: '言語:',
+        fontLabel: 'フォント:',
+        checkBtn: 'チェックする',
+        autoFixBtn: '自動修正',
+        clearBtn: 'クリア',
+        applyFix: '修正',
+        ignoreFix: '無視'
+      },
+      zh: {
+        appTitle: '语法与拼写检查器',
+        dlAppBtn: '下载应用',
+        tabText: '文本',
+        tabImage: '图片 (OCR)',
+        docLangLabel: '语言:',
+        fontLabel: '字体:',
+        checkBtn: '检查语法',
+        autoFixBtn: '一键修正',
+        clearBtn: '清空',
+        applyFix: '修正',
+        ignoreFix: '忽略'
+      }
+    };
+
+    // Built-in Sinhala & English Dictionaries & Rules
+    const SINHALA_SPELLING = {
+      'නිවරදි': 'නිවැරදි',
+      'පරික්ෂා': 'පරීක්ෂා',
+      'අවෂ්‍ය': 'අවශ්‍ය',
+      'වින්යාසය': 'වින්‍යාසය',
+      'ස්ව්‍යංක්‍රීයව': 'ස්වයංක්‍රීයව',
+      'ස්වයංක්‍රියව': 'ස්වයංක්‍රීයව',
+      'ව්‍යාකරන': 'ව්‍යාකරණ',
+      'මෘදුකාන්ග': 'මෘදුකාංග',
+      'පහසුකන්': 'පහසුකම්',
+      'ලන්කාව': 'ලංකාව',
+      'සින්හල': 'සිංහල',
+      'සන්වර්ධනය': 'සංවර්ධනය',
+      'ප්‍රශ්ණය': 'ප්‍රශ්නය',
+      'විෂේශ': 'විශේෂ',
+      'ශ්‍රි': 'ශ්‍රී',
+      'බුද්දිමත්': 'බුද්ධිමත්',
+      'උත්සහය': 'උත්සාහය',
+      'සාර්තක': 'සාර්ථක',
+      'ආරම්බ': 'ආරම්භ',
+      'ප්‍රතිපල': 'ප්‍රතිඵල',
+      'අධ්‍යාපණ': 'අධ්‍යාපන',
+      'කරුනාකර': 'කරුණාකර',
+      'ස්තුතියී': 'ස්තුතියි',
+      'හොදයි': 'හොඳයි',
+      'දැං': 'දැන්',
+      'වින්ඩොවුස්': 'වින්ඩෝස්',
+      'පහසුකමක්ද': 'පහසුකමක් ද'
+    };
+
+    const ENGLISH_SPELLING = {
+      'teh': 'the', 'recieve': 'receive', 'seperate': 'separate', 'definately': 'definitely',
+      'occured': 'occurred', 'untill': 'until', 'wierd': 'weird', 'acheive': 'achieve',
+      'arguement': 'argument', 'beleive': 'believe', 'calender': 'calendar', 'commitee': 'committee',
+      'embarass': 'embarrass', 'enviroment': 'environment', 'existance': 'existence',
+      'goverment': 'government', 'grammer': 'grammar', 'independant': 'independent',
+      'knowlege': 'knowledge', 'langauge': 'language', 'neccessary': 'necessary',
+      'occassion': 'occasion', 'persue': 'pursue', 'posession': 'possession',
+      'prefered': 'preferred', 'privelege': 'privilege', 'publically': 'publicly',
+      'realy': 'really', 'refered': 'referred', 'religous': 'religious',
+      'remeber': 'remember', 'succesful': 'successful', 'suprise': 'surprise',
+      'tommorrow': 'tomorrow', 'truely': 'truly', 'wich': 'which', 'becuase': 'because',
+      'thier': 'their', 'freind': 'friend', 'alot': 'a lot', 'dont': "don't",
+      'cant': "can't", 'wont': "won't", 'didnt': "didn't", 'isnt': "isn't",
+      'wasnt': "wasn't", 'havent': "haven't", 'shouldnt': "shouldn't",
+      'wouldnt': "wouldn't", 'couldnt': "couldn't", 'iam': 'I am', 'im': "I'm"
+    };
+
+    // DOM Elements
+    const el = (id) => document.getElementById(id);
+    const mainTextarea = el('mainTextarea');
+    const highlightView = el('highlightView');
+    const issuesContainer = el('issuesContainer');
+
+    function showToast(msg) {
+      const toast = el('toast');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => toast.classList.add('hidden'), 2800);
+    }
+
+    function setStatus(visible, text = '', pct = '') {
+      const banner = el('statusBanner');
+      if (!visible) {
+        banner.classList.add('hidden');
+        return;
+      }
+      banner.classList.remove('hidden');
+      el('statusText').textContent = text;
+      el('statusPct').textContent = pct;
+    }
+
+    function updateStats() {
+      const txt = mainTextarea.value;
+      const words = txt.trim() ? txt.trim().split(/\s+/).length : 0;
+      el('statWordsVal').textContent = words;
+      el('statCharsVal').textContent = txt.length;
+      el('statIssuesVal').textContent = state.issues.length;
+      el('statFixedVal').textContent = state.fixedCount;
+      el('issuesBadge').textContent = state.issues.length;
+    }
+
+    function applyUiLanguage() {
+      const dict = { ...i18n.en, ...(i18n[state.uiLang] || {}) };
+      el('appTitle').textContent = dict.appTitle;
+      document.querySelectorAll('[data-i18n]').forEach((node) => {
+        const key = node.getAttribute('data-i18n');
+        if (dict[key]) node.textContent = dict[key];
+      });
+      document.documentElement.dir = state.uiLang === 'ar' ? 'rtl' : 'ltr';
+      renderIssues();
+    }
+
+    // Grammar & Spelling Analyzer
+    function analyzeTextLocal(text, langPref) {
+      const issues = [];
+      let idCounter = 1;
+
+      const isSinhala = langPref === 'si' || (langPref === 'auto' && /[\u0D80-\u0DFF]/.test(text));
+      const isEnglish = langPref === 'en' || (langPref === 'auto' && /[A-Za-z]/.test(text));
+
+      // 1. Multiple spaces
+      const multiSpaceRegex = / {2,}/g;
+      let m;
+      while ((m = multiSpaceRegex.exec(text)) !== null) {
+        issues.push({
+          id: idCounter++,
+          type: 'spacing',
+          start: m.index,
+          end: m.index + m[0].length,
+          original: m[0],
+          suggestion: ' ',
+          reasonSi: 'අනවශ්‍ය අමතර හිස්තැන් ඉවත් කරන්න.',
+          reasonEn: 'Remove extra consecutive spaces.'
+        });
+      }
+
+      // 2. Space before punctuation
+      const spaceBeforePunct = /\s+([,.!?;:])/g;
+      while ((m = spaceBeforePunct.exec(text)) !== null) {
+        issues.push({
+          id: idCounter++,
+          type: 'spacing',
+          start: m.index,
+          end: m.index + m[0].length,
+          original: m[0],
+          suggestion: m[1],
+          reasonSi: 'විරාම ලකුණට පෙර හිස්තැනක් අවශ්‍ය නොවේ.',
+          reasonEn: 'Remove space before punctuation mark.'
+        });
+      }
+
+      // 3. Repeated consecutive words
+      const repeatRegex = /\b([A-Za-z]+)\s+\1\b/gi;
+      while ((m = repeatRegex.exec(text)) !== null) {
+        issues.push({
+          id: idCounter++,
+          type: 'grammar',
+          start: m.index,
+          end: m.index + m[0].length,
+          original: m[0],
+          suggestion: m[1],
+          reasonSi: 'එකම වචනය දෙවරක් ලියැවී ඇත.',
+          reasonEn: 'Repeated word detected.'
+        });
+      }
+
+      // 4. Sinhala Spelling & Grammar Rules
+      if (isSinhala) {
+        for (const [wrong, right] of Object.entries(SINHALA_SPELLING)) {
+          let idx = text.indexOf(wrong);
+          while (idx !== -1) {
+            issues.push({
+              id: idCounter++,
+              type: 'spelling',
+              start: idx,
+              end: idx + wrong.length,
+              original: wrong,
+              suggestion: right,
+              reasonSi: `"${wrong}" වෙනුවට නිවැරදි සිංහල අක්ෂර වින්‍යාසය "${right}" වේ.`,
+              reasonEn: `Correct Sinhala spelling is "${right}".`
+            });
+            idx = text.indexOf(wrong, idx + wrong.length);
+          }
+        }
+
+        // Sinhala subject-verb ending check: මම ... යනවා/කරනවා vs ලිඛිත රීතිය, or අපි ... යනවා -> යමු
+        const siWeRegex = /අපි\s+([^\.\n]{1,40}?)\s+(යනවා|කරනවා|එනවා)/g;
+        while ((m = siWeRegex.exec(text)) !== null) {
+          const verbMap = { 'යනවා': 'යමු', 'කරනවා': 'කරමු', 'එනවා': 'එමු' };
+          const sug = `අපි ${m[1]} ${verbMap[m[2]] || m[2]}`;
+          issues.push({
+            id: idCounter++,
+            type: 'grammar',
+            start: m.index,
+            end: m.index + m[0].length,
+            original: m[0],
+            suggestion: sug,
+            reasonSi: '"අපි" උක්තය සමඟ බහුවචන ක්‍රියාපද රූපය (-මු) යෙදීම වඩාත් නිවැරදිය.',
+            reasonEn: 'Use plural verb ending (-mu) with "අපි" (we).'
+          });
+        }
+      }
+
+      // 5. English Spelling & Grammar Rules
+      if (isEnglish) {
+        const wordRegex = /\b[A-Za-z]+\b/g;
+        while ((m = wordRegex.exec(text)) !== null) {
+          const w = m[0];
+          const lower = w.toLowerCase();
+          if (ENGLISH_SPELLING[lower]) {
+            let sug = ENGLISH_SPELLING[lower];
+            if (w[0] === w[0].toUpperCase() && sug[0] !== sug[0].toUpperCase()) {
+              sug = sug[0].toUpperCase() + sug.slice(1);
+            }
+            issues.push({
+              id: idCounter++,
+              type: 'spelling',
+              start: m.index,
+              end: m.index + w.length,
+              original: w,
+              suggestion: sug,
+              reasonSi: `අක්ෂර වින්‍යාස දෝෂයකි: "${w}" → "${sug}"`,
+              reasonEn: `Misspelled word: "${w}" should be "${sug}".`
+            });
+          } else if (w === 'i') {
+            issues.push({
+              id: idCounter++,
+              type: 'grammar',
+              start: m.index,
+              end: m.index + 1,
+              original: 'i',
+              suggestion: 'I',
+              reasonSi: 'ඉංග්‍රීසි "I" සර්වනාමය සැමවිටම Capital අකුරෙන් ලිවිය යුතුය.',
+              reasonEn: 'Pronoun "I" must always be capitalized.'
+            });
+          }
+        }
+
+        // a / an article checks
+        const aAnRegex = /\b(a)\s+([aeiou][a-z]+)\b/gi;
+        while ((m = aAnRegex.exec(text)) !== null) {
+          const nextWord = m[2].toLowerCase();
+          if (!nextWord.startsWith('uni') && !nextWord.startsWith('use') && !nextWord.startsWith('one')) {
+            const cap = m[1][0] === 'A' ? 'An' : 'an';
+            issues.push({
+              id: idCounter++,
+              type: 'grammar',
+              start: m.index,
+              end: m.index + m[0].length,
+              original: m[0],
+              suggestion: `${cap} ${m[2]}`,
+              reasonSi: `ස්වර අකුරකින් ආරම්භ වන "${m[2]}" සඳහා "a" වෙනුවට "${cap}" යොදන්න.`,
+              reasonEn: `Use "${cap}" before vowel sound "${m[2]}".`
+            });
+          }
+        }
+
+        // Subject-verb simple rules
+        const svRules = [
+          { re: /\b(he|she|it)\s+(go|have|do|are|were)\b/gi, map: { go: 'goes', have: 'has', do: 'does', are: 'is', were: 'was' } },
+          { re: /\b(they|we|you)\s+(is|was|has)\b/gi, map: { is: 'are', was: 'were', has: 'have' } }
+        ];
+        for (const rule of svRules) {
+          while ((m = rule.re.exec(text)) !== null) {
+            const fixedVerb = rule.map[m[2].toLowerCase()];
+            if (fixedVerb) {
+              issues.push({
+                id: idCounter++,
+                type: 'grammar',
+                start: m.index,
+                end: m.index + m[0].length,
+                original: m[0],
+                suggestion: `${m[1]} ${fixedVerb}`,
+                reasonSi: `ව්‍යාකරණ දෝෂයකි: "${m[1]}" සමඟ "${fixedVerb}" යෙදිය යුතුය.`,
+                reasonEn: `Subject-verb agreement: use "${fixedVerb}" with "${m[1]}".`
+              });
+            }
+          }
+        }
+      }
+
+      // Deduplicate overlapping ranges (keep earliest / highest priority)
+      issues.sort((a, b) => a.start - b.start || (b.end - b.start) - (a.end - a.start));
+      const clean = [];
+      let lastEnd = -1;
+      for (const item of issues) {
+        if (item.start >= lastEnd) {
+          clean.push(item);
+          lastEnd = item.end;
+        }
+      }
+      return clean;
+    }
+
+    // Optional Gemini API Check
+    async function analyzeWithGemini(text) {
+      if (!state.geminiKey) return null;
+      const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(state.geminiKey)}`;
+      const prompt = `Analyze the following Sinhala/English text for grammar, spelling, and punctuation errors. Return ONLY valid JSON array of objects with keys: "original" (exact substring in text), "suggestion" (corrected substring), "type" ("spelling"|"grammar"|"spacing"), "reasonSi" (brief Sinhala explanation), "reasonEn" (brief English explanation). Text:\n\n${text}`;
+      const resp = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: prompt }] }]
+        })
+      });
+      if (!resp.ok) throw new Error('Gemini API error');
+      const data = await resp.json();
+      const raw = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
+      const match = raw.match(/\[[\s\S]*\]/);
+      if (!match) return null;
+      const parsed = JSON.parse(match[0]);
+      const mapped = [];
+      let idx = 1;
+      for (const item of parsed) {
+        if (!item.original || !item.suggestion || item.original === item.suggestion) continue;
+        const pos = text.indexOf(item.original);
+        if (pos !== -1) {
+          mapped.push({
+            id: idx++,
+            type: ['spelling', 'grammar', 'spacing'].includes(item.type) ? item.type : 'grammar',
+            start: pos,
+            end: pos + item.original.length,
+            original: item.original,
+            suggestion: item.suggestion,
+            reasonSi: item.reasonSi || 'AI මගින් හඳුනාගත් නිවැරදි කිරීම.',
+            reasonEn: item.reasonEn || 'AI suggested correction.'
+          });
+        }
+      }
+      return mapped;
+    }
+
+    async function runCheck() {
+      const txt = mainTextarea.value;
+      state.text = txt;
+      if (!txt.trim()) {
+        state.issues = [];
+        renderIssues();
+        renderHighlightView();
+        updateStats();
+        showToast(state.uiLang === 'si' ? 'පළමුව පෙළක් ඇතුළත් කරන්න.' : 'Please enter some text first.');
+        return;
+      }
+
+      const langPref = el('docLangSelect').value;
+      let found = analyzeTextLocal(txt, langPref);
+
+      if (state.geminiKey) {
+        setStatus(true, state.uiLang === 'si' ? 'AI මගින් ගැඹුරින් පරීක්ෂා කරමින්...' : 'Running deep AI check...', '');
+        try {
+          const aiIssues = await analyzeWithGemini(txt);
+          if (aiIssues && aiIssues.length > 0) {
+            // Merge AI issues with local issues without overlaps
+            const merged = [...found];
+            for (const ai of aiIssues) {
+              const overlaps = merged.some(m => !(ai.end <= m.start || ai.start >= m.end));
+              if (!overlaps) merged.push(ai);
+            }
+            merged.sort((a, b) => a.start - b.start);
+            found = merged;
+          }
+        } catch (err) {
+          showToast(state.uiLang === 'si' ? 'AI සම්බන්ධතාව අසාර්ථකයි; දේශීය එන්ජිම භාවිතා විය.' : 'AI unavailable; used built-in engine.');
+        } finally {
+          setStatus(false);
+        }
+      }
+
+      state.issues = found;
+      renderIssues();
+      renderHighlightView();
+      updateStats();
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    function renderHighlightView() {
+      const txt = mainTextarea.value;
+      if (!state.issues.length) {
+        highlightView.innerHTML = escapeHtml(txt);
+        return;
+      }
+      let html = '';
+      let cursor = 0;
+      for (const issue of state.issues) {
+        html += escapeHtml(txt.slice(cursor, issue.start));
+        const cls = issue.type === 'spelling' ? 'err-spelling' : issue.type === 'grammar' ? 'err-grammar' : 'err-spacing';
+        html += `<span class="${cls}" title="${escapeHtml(issue.suggestion)}">${escapeHtml(txt.slice(issue.start, issue.end))}</span>`;
+        cursor = issue.end;
+      }
+      html += escapeHtml(txt.slice(cursor));
+      highlightView.innerHTML = html;
+    }
+
+    function renderIssues() {
+      const dict = { ...i18n.en, ...(i18n[state.uiLang] || {}) };
+      if (!mainTextarea.value.trim()) {
+        issuesContainer.innerHTML = `<div class="text-center py-10 text-slate-400 text-sm"><p>${escapeHtml(dict.issuesEmpty)}</p></div>`;
+        return;
+      }
+      if (!state.issues.length) {
+        issuesContainer.innerHTML = `<div class="text-center py-10 text-emerald-600 text-sm font-medium"><p>${escapeHtml(dict.noIssuesFound)}</p></div>`;
+        return;
+      }
+
+      issuesContainer.innerHTML = state.issues.map((issue) => {
+        const badgeCls = issue.type === 'spelling'
+          ? 'bg-red-50 text-red-700 border-red-200'
+          : issue.type === 'grammar'
+            ? 'bg-amber-50 text-amber-700 border-amber-200'
+            : 'bg-blue-50 text-blue-700 border-blue-200';
+        const reason = state.uiLang === 'si' ? issue.reasonSi : issue.reasonEn;
+        return `
+          <div class="p-3 rounded-xl border border-slate-200 bg-slate-50/70 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full border ${badgeCls}">${escapeHtml(issue.type.toUpperCase())}</span>
+              <div class="flex items-center gap-1.5">
+                <button type="button" data-action="fix" data-id="${issue.id}" class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition">${escapeHtml(dict.applyFix)}</button>
+                <button type="button" data-action="ignore" data-id="${issue.id}" class="px-2 py-1 rounded-lg bg-slate-200 hover:bg-slate-300 text-slate-700 text-xs font-medium transition">${escapeHtml(dict.ignoreFix)}</button>
+              </div>
+            </div>
+            <div class="text-xs sm:text-sm flex flex-wrap items-center gap-1.5">
+              <span class="line-through text-red-600 bg-red-50 px-1.5 py-0.5 rounded">${escapeHtml(issue.original)}</span>
+              <span class="text-slate-400">→</span>
+              <span class="font-semibold text-emerald-700 bg-emerald-50 px-1.5 py-0.5 rounded">${escapeHtml(issue.suggestion)}</span>
+            </div>
+            <p class="text-xs text-slate-600">${escapeHtml(reason)}</p>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function applySingleFix(issueId) {
+      const idx = state.issues.findIndex((i) => i.id === issueId);
+      if (idx === -1) return;
+      const issue = state.issues[idx];
+      const txt = mainTextarea.value;
+      const newTxt = txt.slice(0, issue.start) + issue.suggestion + txt.slice(issue.end);
+      mainTextarea.value = newTxt;
+      state.fixedCount += 1;
+      runCheck();
+    }
+
+    function ignoreSingleIssue(issueId) {
+      state.issues = state.issues.filter((i) => i.id !== issueId);
+      renderIssues();
+      renderHighlightView();
+      updateStats();
+    }
+
+    async function autoFixAll() {
+      if (!mainTextarea.value.trim()) {
+        showToast(state.uiLang === 'si' ? 'පළමුව පෙළක් ඇතුළත් කරන්න.' : 'Please enter text first.');
+        return;
+      }
+      if (!state.issues.length) {
+        await runCheck();
+      }
+      if (!state.issues.length) {
+        showToast(state.uiLang === 'si' ? 'නිවැරදි කිරීමට දෝෂ නොමැත!' : 'No issues to fix!');
+        return;
+      }
+      let txt = mainTextarea.value;
+      const sortedDesc = [...state.issues].sort((a, b) => b.start - a.start);
+      for (const issue of sortedDesc) {
+        txt = txt.slice(0, issue.start) + issue.suggestion + txt.slice(issue.end);
+        state.fixedCount += 1;
+      }
+      mainTextarea.value = txt;
+      await runCheck();
+      showToast(state.uiLang === 'si' ? 'සියලුම දෝෂ ස්වයංක්‍රීයව නිවැරදි කරන ලදී!' : 'All detected issues auto-corrected!');
+    }
+
+    // File Handlers
+    async function handlePdfFile(file) {
+      if (!file) return;
+      if (!window.pdfjsLib) {
+        showToast('PDF library still loading, please try again.');
+        return;
+      }
+      try {
+        setStatus(true, state.uiLang === 'si' ? 'PDF ගොනුව කියවමින් පවතී...' : 'Extracting text from PDF...', '0%');
+        const arrayBuffer = await file.arrayBuffer();
+        const pdf = await pdfjsLib.getDocument({ data: arrayBuffer }).promise;
+        let fullText = '';
+        for (let p = 1; p <= pdf.numPages; p++) {
+          const page = await pdf.getPage(p);
+          const content = await page.getTextContent();
+          const pageText = content.items.map((it) => it.str).join(' ');
+          fullText += pageText + '\n\n';
+          setStatus(true, state.uiLang === 'si' ? `PDF පිටු කියවමින් (${p}/${pdf.numPages})...` : `Reading PDF (${p}/${pdf.numPages})...`, `${Math.round((p / pdf.numPages) * 100)}%`);
+        }
+        mainTextarea.value = fullText.trim();
+        setStatus(false);
+        await runCheck();
+      } catch (err) {
+        setStatus(false);
+        showToast(state.uiLang === 'si' ? 'PDF ගොනුව කියවීමේ දෝෂයකි.' : 'Failed to read PDF file.');
+      }
+    }
+
+    async function handleWordFile(file) {
+      if (!file) return;
+      if (!window.mammoth) {
+        showToast('Word library still loading, please try again.');
+        return;
+      }
+      try {
+        setStatus(true, state.uiLang === 'si' ? 'Word ගොනුව කියවමින් පවතී...' : 'Extracting text from Word...', '');
+        const arrayBuffer = await file.arrayBuffer();
+        const result = await mammoth.extractRawText({ arrayBuffer });
+        mainTextarea.value = (result.value || '').trim();
+        setStatus(false);
+        await runCheck();
+      } catch (err) {
+        setStatus(false);
+        showToast(state.uiLang === 'si' ? 'Word (.docx) ගොනුව කියවීමේ දෝෂයකි.' : 'Failed to read Word file.');
+      }
+    }
+
+    async function handleImageFile(file) {
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        el('imagePreview').src = e.target.result;
+        el('imagePreview').classList.remove('hidden');
+        el('imagePlaceholder').classList.add('hidden');
+      };
+      reader.readAsDataURL(file);
+
+      if (!window.Tesseract) {
+        showToast('OCR library still loading, please try again.');
+        return;
+      }
+      try {
+        const ocrLang = el('ocrLangSelect').value;
+        setStatus(true, state.uiLang === 'si' ? 'පින්තූරයේ අකුරු කියවමින් (OCR)...' : 'Scanning image text (OCR)...', '0%');
+        const result = await Tesseract.recognize(file, ocrLang, {
+          logger: (m) => {
+            if (m.status === 'recognizing text' && typeof m.progress === 'number') {
+              setStatus(true, state.uiLang === 'si' ? 'පින්තූරයේ අකුරු කියවමින් (OCR)...' : 'Scanning image text (OCR)...', `${Math.round(m.progress * 100)}%`);
+            }
+          }
+        });
+        mainTextarea.value = (result.data.text || '').trim();
+        setStatus(false);
+        await runCheck();
+      } catch (err) {
+        setStatus(false);
+        showToast(state.uiLang === 'si' ? 'පින්තූරය කියවීමේ දෝෂයකි.' : 'OCR failed on this image.');
+      }
+    }
+
+    // Event Listeners
+    document.querySelectorAll('.tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const tab = btn.getAttribute('data-tab');
+        state.activeTab = tab;
+        document.querySelectorAll('.tab-btn').forEach((b) => {
+          b.classList.remove('bg-indigo-600', 'text-white', 'shadow-sm');
+          b.classList.add('bg-slate-100', 'text-slate-700');
+        });
+        btn.classList.add('bg-indigo-600', 'text-white', 'shadow-sm');
+        btn.classList.remove('bg-slate-100', 'text-slate-700');
+
+        el('panelPdf').classList.toggle('hidden', tab !== 'pdf');
+        el('panelWord').classList.toggle('hidden', tab !== 'word');
+        el('panelImage').classList.toggle('hidden', tab !== 'image');
+      });
+    });
+
+    el('uiLangSelect').addEventListener('change', (e) => {
+      state.uiLang = e.target.value;
+      applyUiLanguage();
+    });
+
+    el('fontSelect').addEventListener('change', (e) => {
+      const font = e.target.value;
+      mainTextarea.style.fontFamily = font;
+      highlightView.style.fontFamily = font;
+      el('printArea').style.fontFamily = font;
+      showToast(state.uiLang === 'si' ? 'ෆොන්ට් එක වෙනස් කරන ලදී!' : 'Font updated!');
+    });
+
+    el('btnDownloadApp').addEventListener('click', () => {
+      const fullHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+      downloadBlob(fullHtml, 'Grammar_Checker_s_dhananjaya.html', 'text/html;charset=utf-8');
+      showToast(state.uiLang === 'si' ? 'ඇප් ගොනුව බාගත වේ! (Windows & Android)' : 'Downloading standalone app (.html)!');
+    });
+
+    el('inputPdf').addEventListener('change', (e) => handlePdfFile(e.target.files[0]));
+    el('inputWord').addEventListener('change', (e) => handleWordFile(e.target.files[0]));
+    el('inputImage').addEventListener('change', (e) => handleImageFile(e.target.files[0]));
+
+    el('btnSampleSi').addEventListener('click', () => {
+      mainTextarea.value = 'මම අද සින්හල ව්‍යාකරන හා අක්ෂර වින්යාසය පරික්ෂා කරන මෘදුකාන්ග කිහිපයක් බැලුවා . අපි හෙට පාසල් යනවා . එය ඉතා හොදයි.';
+      runCheck();
+    });
+
+    el('btnSampleEn').addEventListener('click', () => {
+      mainTextarea.value = 'i recieve teh document yesterday , and she have a apple on the desk . They was realy happy because it is a great grammer tool.';
+      runCheck();
+    });
+
+    el('btnClear').addEventListener('click', () => {
+      mainTextarea.value = '';
+      state.issues = [];
+      state.fixedCount = 0;
+      renderIssues();
+      renderHighlightView();
+      updateStats();
+    });
+
+    el('btnCheck').addEventListener('click', runCheck);
+    el('btnAutoFixAll').addEventListener('click', autoFixAll);
+
+    mainTextarea.addEventListener('input', updateStats);
+
+    el('viewEditBtn').addEventListener('click', () => {
+      state.viewMode = 'edit';
+      mainTextarea.classList.remove('hidden');
+      highlightView.classList.add('hidden');
+      el('viewEditBtn').classList.add('bg-white', 'border', 'border-slate-300', 'text-slate-800', 'shadow-sm');
+      el('viewDiffBtn').classList.remove('bg-white', 'border', 'border-slate-300', 'text-slate-800', 'shadow-sm');
+    });
+
+    el('viewDiffBtn').addEventListener('click', () => {
+      state.viewMode = 'diff';
+      renderHighlightView();
+      mainTextarea.classList.add('hidden');
+      highlightView.classList.remove('hidden');
+      el('viewDiffBtn').classList.add('bg-white', 'border', 'border-slate-300', 'text-slate-800', 'shadow-sm');
+      el('viewEditBtn').classList.remove('bg-white', 'border', 'border-slate-300', 'text-slate-800', 'shadow-sm');
+    });
+
+    issuesContainer.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-action]');
+      if (!btn) return;
+      const id = Number(btn.getAttribute('data-id'));
+      const action = btn.getAttribute('data-action');
+      if (action === 'fix') applySingleFix(id);
+      if (action === 'ignore') ignoreSingleIssue(id);
+    });
+
+    // Export & Copy
+    el('btnCopy').addEventListener('click', async () => {
+      const txt = mainTextarea.value;
+      try {
+        await navigator.clipboard.writeText(txt);
+      } catch (e) {
+        mainTextarea.select();
+        document.execCommand('copy');
+      }
+      showToast(state.uiLang === 'si' ? 'පෙළ Copy කරන ලදී!' : 'Copied to clipboard!');
+    });
+
+    function downloadBlob(content, filename, mime) {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    el('btnDlTxt').addEventListener('click', () => {
+      downloadBlob(mainTextarea.value, 'corrected_by_sdhananjaya.txt', 'text/plain;charset=utf-8');
+    });
+
+    el('btnDlDoc').addEventListener('click', () => {
+      const activeFont = el('fontSelect').value || "'Noto Sans Sinhala', Arial";
+      const docHtml = `<html><head><meta charset="utf-8"></head><body><p style="font-family: ${activeFont}; white-space: pre-wrap;">${escapeHtml(mainTextarea.value)}</p><hr><p style="font-size:10pt;color:#666;">Created with Grammar Checker by s@dhananjaya</p></body></html>`;
+      downloadBlob(docHtml, 'corrected_by_sdhananjaya.doc', 'application/msword;charset=utf-8');
+    });
+
+    el('btnPrintPdf').addEventListener('click', () => {
+      el('printArea').textContent = mainTextarea.value;
+      window.print();
+    });
+
+    // Modals
+    el('btnPlatformModal').addEventListener('click', () => el('platformModal').classList.remove('hidden'));
+    el('closePlatformModal').addEventListener('click', () => el('platformModal').classList.add('hidden'));
+    el('okPlatformModal').addEventListener('click', () => el('platformModal').classList.add('hidden'));
+
+    el('btnAiSettings').addEventListener('click', () => {
+      el('geminiKeyInput').value = state.geminiKey;
+      el('aiModal').classList.remove('hidden');
+    });
+    el('closeAiModal').addEventListener('click', () => el('aiModal').classList.add('hidden'));
+    el('saveAiKey').addEventListener('click', () => {
+      state.geminiKey = el('geminiKeyInput').value.trim();
+      try { localStorage.setItem('sdhananjaya_gemini_key', state.geminiKey); } catch (e) {}
+      el('aiModal').classList.add('hidden');
+      showToast(state.uiLang === 'si' ? 'AI Key සුරකින ලදී!' : 'AI Key saved!');
+    });
+    el('clearAiKey').addEventListener('click', () => {
+      state.geminiKey = '';
+      el('geminiKeyInput').value = '';
+      try { localStorage.removeItem('sdhananjaya_gemini_key'); } catch (e) {}
+      el('aiModal').classList.add('hidden');
+      showToast(state.uiLang === 'si' ? 'AI Key ඉවත් කරන ලදී.' : 'AI Key cleared.');
+    });
+
+    // Init
+    if (window.lucide) lucide.createIcons();
+    applyUiLanguage();
+    updateStats();
+  </script>
+
+</body></html>
